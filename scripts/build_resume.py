@@ -49,13 +49,11 @@ section('Resumo profissional')
 p('Desenvolvedor full stack com experiência em aplicações web, APIs REST, integrações com ERPs e automação de processos. Base técnica em PHP/Laravel e JavaScript/Vue.js. Atualmente, desenvolvo o front-end do Strategy Analytics v2 e minha experiência PJ na Mauá Group inclui a construção full stack do Mauá Sinc com apoio de IA. Experiência com manutenção de legado, bancos de dados, implantação e evolução de sistemas.')
 section('Experiência profissional')
 job('Mauá Group | Desenvolvedor Full Stack Pleno','Backend Pleno → Full Stack Pleno<br/>Dez/2024 - até o momento | PJ',[
-'Atuação no Mauá Sinc, plataforma interna da Mauá Group, com apoio de IA ao desenvolvimento.',
+'Desenvolvimento de APIs REST, manutenção e evolução de sistemas legados e criação de produtos para a Mauá Group.',
+'Migração do banco de dados legado das Lojas Viva de MT para o TOTVS.',
+'Construção do Mauá Sinc com apoio de IA, da interface às regras de negócio, incluindo integração com TOTVS e controle de acesso por perfil e módulo.',
 'Manutenção e evolução de sistemas React e criação de produtos como o Mauá Bem-Estar, com fluxos de contratos, comissões e metas.',
-'Desenvolvimento de interfaces, regras de negócio e integrações para CRM, financeiro, processos de RH e dashboards, com Laravel, JavaScript e Tailwind.',
-'Migração do banco de dados legado das Lojas Viva de MT, empresa da Mauá Group, para o TOTVS.',
-'Sincronização com o ERP TOTVS e implementação de permissões por papel e módulo, usando IA como apoio à construção e evolução do sistema.',
-'Desenvolvimento e manutenção de sistemas legados, APIs REST e integrações com Bling, Sublimity, Wake, GetNet e Mercado Pago.',
-'Automação de processos, logs integrados ao Slack e monitoramento de servidores em produção.',
+'Integrações com Bling, Sublimity, Wake, GetNet e Mercado Pago; automação de processos, logs integrados ao Slack e monitoramento de servidores em produção.',
 'Tecnologias: PHP, Laravel, JavaScript, React, Tailwind, jQuery, Bootstrap, MySQL e PostgreSQL.'
 ])
 job('Strategy Analytics | Consultor Desenvolvedor Full Stack','Mai/2024 - até o momento | Autônomo',[
