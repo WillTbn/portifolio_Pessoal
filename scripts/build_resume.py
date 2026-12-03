@@ -48,8 +48,8 @@ p('<link href="https://github.com/WillTbn">GitHub: WillTbn</link>  |  <link href
 section('Resumo profissional')
 p('Desenvolvedor full stack com experiência em aplicações web, APIs REST, integrações com ERPs e automação de processos. Base técnica em PHP/Laravel e JavaScript/Vue.js. Atualmente, desenvolvo o front-end do Strategy Analytics v2 e minha experiência PJ na Leader (Grupo Mauá) inclui a construção full stack do Mauá Sinc com apoio de IA. Experiência com manutenção de legado, bancos de dados, implantação e evolução de sistemas.')
 section('Experiência profissional')
-job('Backend Pleno - Leader (Grupo Mauá)','Dez/2024 - até o momento | PJ',[
-'Atuação full stack com IA no Mauá Sinc, plataforma interna do Grupo Mauá, como parte da experiência na Leader.',
+job('Leader (Grupo Mauá) | Desenvolvedor Full Stack Pleno','Dez/2024 - até o momento | PJ',[
+'Evolução de Desenvolvedor Backend Pleno para Desenvolvedor Full Stack Pleno, com atuação no Mauá Sinc, plataforma interna do Grupo Mauá, e apoio de IA ao desenvolvimento.',
 'Desenvolvimento de interfaces, regras de negócio e integrações para CRM, financeiro, processos de RH e dashboards, com Laravel, JavaScript e Tailwind.',
 'Sincronização com o ERP TOTVS e implementação de permissões por papel e módulo, usando IA como apoio à construção e evolução do sistema.',
 'Desenvolvimento e manutenção de sistemas legados, APIs REST e integrações com Bling, Sublimity, Wake, GetNet e Mercado Pago.',
@@ -76,8 +76,8 @@ job('Sistema Venda Direta | Consultor Desenvolvedor de Software','Mar/2020 - Jan
 'Manutenção e evolução de sistemas PHP para venda direta; reestruturação de módulos de escritório virtual, loja virtual e centro de distribuição.',
 'Desenvolvimento de APIs REST para integrar ERPs, pagamentos e logística. Atuação da análise de requisitos à implantação em Linux, PHP, MySQL e Bootstrap.'
 ])
-job('Exis Serviços | Suporte Técnico','Set/2018 - Jan/2022 | CLT',[
-'Suporte na TI da Light para aplicativo de leitura de consumo, com testes, documentação, treinamentos, implantação em campo e levantamento de requisitos.'
+job('Exis Serviços | Suporte ao Usuário','Set/2018 - Jan/2022 | CLT',[
+'Suporte aos usuários do aplicativo de leitura de consumo na operação de TI da Light, com testes, documentação, treinamentos, implantação em campo e levantamento de requisitos.'
 ])
 job('BucardCode | Desenvolvedor - Projetos e consultoria','2018 - até o momento | PJ',[
 'Desenvolvimento de sites em WordPress, PWAs com Vue.js, MVPs sob demanda e consultoria em sistemas full stack.'
