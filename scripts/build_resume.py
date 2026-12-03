@@ -46,15 +46,17 @@ p('Desenvolvedor Full Stack | Laravel, Vue.js e desenvolvimento com IA','role')
 p('Rio de Janeiro, RJ | (21) 98342-5387 | <link href="mailto:jlbnunes@live.com">jlbnunes@live.com</link>','contact')
 p('<link href="https://github.com/WillTbn">GitHub: WillTbn</link>  |  <link href="https://www.linkedin.com/in/jlbnunes">LinkedIn: jlbnunes</link>  |  <link href="https://jorgelbnunes.com.br">Portfólio: jorgelbnunes.com.br</link>','contact')
 section('Resumo profissional')
-p('Desenvolvedor full stack com experiência em aplicações web, APIs REST, integrações com ERPs e automação de processos. Base técnica em PHP/Laravel e JavaScript/Vue.js. Atualmente, desenvolvo o front-end do Strategy Analytics v2 e minha experiência PJ na Leader (Grupo Mauá) inclui a construção full stack do Mauá Sinc com apoio de IA. Experiência com manutenção de legado, bancos de dados, implantação e evolução de sistemas.')
+p('Desenvolvedor full stack com experiência em aplicações web, APIs REST, integrações com ERPs e automação de processos. Base técnica em PHP/Laravel e JavaScript/Vue.js. Atualmente, desenvolvo o front-end do Strategy Analytics v2 e minha experiência PJ na Mauá Group inclui a construção full stack do Mauá Sinc com apoio de IA. Experiência com manutenção de legado, bancos de dados, implantação e evolução de sistemas.')
 section('Experiência profissional')
-job('Leader (Grupo Mauá) | Desenvolvedor Full Stack Pleno','Dez/2024 - até o momento | PJ',[
-'Evolução de Desenvolvedor Backend Pleno para Desenvolvedor Full Stack Pleno, com atuação no Mauá Sinc, plataforma interna do Grupo Mauá, e apoio de IA ao desenvolvimento.',
+job('Mauá Group | Desenvolvedor Full Stack Pleno','Dez/2024 - até o momento | PJ',[
+'Evolução de Desenvolvedor Backend Pleno para Desenvolvedor Full Stack Pleno, com atuação no Mauá Sinc, plataforma interna da Mauá Group, e apoio de IA ao desenvolvimento.',
+'Manutenção e evolução de sistemas React e criação de produtos como o Mauá Bem-Estar, com fluxos de contratos, comissões e metas.',
 'Desenvolvimento de interfaces, regras de negócio e integrações para CRM, financeiro, processos de RH e dashboards, com Laravel, JavaScript e Tailwind.',
+'Migração do banco de dados legado das Lojas Viva de MT, empresa da Mauá Group, para o TOTVS.',
 'Sincronização com o ERP TOTVS e implementação de permissões por papel e módulo, usando IA como apoio à construção e evolução do sistema.',
 'Desenvolvimento e manutenção de sistemas legados, APIs REST e integrações com Bling, Sublimity, Wake, GetNet e Mercado Pago.',
 'Automação de processos, logs integrados ao Slack e monitoramento de servidores em produção.',
-'Tecnologias: PHP, Laravel, JavaScript, Tailwind, jQuery, Bootstrap, MySQL e PostgreSQL.'
+'Tecnologias: PHP, Laravel, JavaScript, React, Tailwind, jQuery, Bootstrap, MySQL e PostgreSQL.'
 ])
 job('Strategy Analytics | Consultor Desenvolvedor Full Stack','Mai/2024 - até o momento | Autônomo',[
 '<b>Strategy Analytics v2 - foco em front-end:</b> desenvolvimento do portal do cliente com Vue.js 3 e Quasar, integrado às APIs.',
@@ -83,7 +85,7 @@ job('BucardCode | Desenvolvedor - Projetos e consultoria','2018 - até o momento
 'Desenvolvimento de sites em WordPress, PWAs com Vue.js, MVPs sob demanda e consultoria em sistemas full stack.'
 ])
 section('Competências técnicas')
-p('<b>Back-end:</b> PHP, Laravel, APIs REST, POO, MVC, SOLID, DTO, PSR-4 e TDD.<br/><b>Front-end:</b> JavaScript, Vue.js, Quasar, Angular, jQuery, HTML, CSS, Tailwind, Bootstrap e WordPress.<br/><b>Dados e infraestrutura:</b> MySQL, PostgreSQL, Docker, Linux, Git/GitHub, CI/CD, AWS (EC2, RDS, S3) e Hostinger.<br/><b>Integrações:</b> ERPs, gateways de pagamento, APIs e automação de processos.<br/><b>Práticas:</b> desenvolvimento com IA, SCRUM, OKR, documentação e análise de requisitos.')
+p('<b>Back-end:</b> PHP, Laravel, APIs REST, POO, MVC, SOLID, DTO, PSR-4 e TDD.<br/><b>Front-end:</b> JavaScript, React, Vue.js, Quasar, Angular, jQuery, HTML, CSS, Tailwind, Bootstrap e WordPress.<br/><b>Dados e infraestrutura:</b> MySQL, PostgreSQL, Docker, Linux, Git/GitHub, CI/CD, AWS (EC2, RDS, S3) e Hostinger.<br/><b>Integrações:</b> ERPs, gateways de pagamento, APIs e automação de processos.<br/><b>Práticas:</b> desenvolvimento com IA, SCRUM, OKR, documentação e análise de requisitos.')
 section('Formação acadêmica')
 p('<b>Análise e Desenvolvimento de Sistemas</b><br/>Universidade Estácio de Sá | Em curso')
 section('Certificações e cursos selecionados')
