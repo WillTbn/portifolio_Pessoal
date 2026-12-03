@@ -167,3 +167,5 @@ h4 { font-size: 1.1rem; }
 .skip-link:hover { color: var(--bg); }
 
 .section-intro { margin-top: 18px; max-width: 60ch; }
+
+.timeline-list .experience-progression { margin-top: 8px; color: var(--text-soft); font-size: .85rem; }
