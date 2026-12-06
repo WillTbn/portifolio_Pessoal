@@ -58,7 +58,7 @@ def main():
                 path = PurePosixPath(entry.filename)
                 if path.is_absolute() or any(p.startswith('.') for p in path.parts) or '\\' in entry.filename:
                     raise ValueError('Unsafe archive path')
-                if path.parts[0] not in ('assets', 'index.html', 'sitemap.xml'):
+                if path.parts[0] not in ('assets', 'index.html', 'sitemap.xml') and path.as_posix() != 'vozlan/privacidade/index.html':
                     raise ValueError('Unexpected archive file')
             if not {'index.html', 'assets/doc/Jorge Nunes-cv.pdf'}.issubset(names):
                 raise ValueError('Required site files missing')

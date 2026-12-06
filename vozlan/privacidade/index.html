@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Saiba como o VozLAN trata áudio, nomes e dados de rede nas chamadas locais.">
+<title>Política de privacidade — VozLAN</title>
+<style>html{color-scheme:light}body{font:18px/1.65 system-ui,sans-serif;color:#152438;background:#fff;margin:0}main{max-width:780px;margin:auto;padding:40px 24px 72px}h1,h2{line-height:1.25;color:#002d62}h1{font-size:36px}h2{font-size:24px;margin-top:36px}a{color:#005f99}footer{border-top:1px solid #ccd5df;margin-top:40px;padding-top:20px;font-size:16px}li{margin-bottom:10px}</style>
+</head>
+<body><main>
+<p>VozLAN · JorgelbnWill</p>
+<h1>Política de privacidade</h1>
+<p>Última atualização: 5 de dezembro de 2026. Esta política descreve o VozLAN para Windows, versão 0.3.</p>
+<p>O VozLAN permite chamadas de voz entre computadores na mesma rede local. O responsável pelo aplicativo é o publicador JorgelbnWill. Para questões de privacidade ou suporte, escreva para <a href="mailto:jlbnunes@live.com">jlbnunes@live.com</a>.</p>
+<h2>Dados usados para a chamada</h2>
+<ul>
+<li><strong>Áudio do microfone:</strong> ao criar ou entrar em uma sala, o aplicativo solicita acesso ao microfone para transmitir sua voz aos demais participantes. Não há recurso de gravação ou transcrição no VozLAN.</li>
+<li><strong>Nome de exibição:</strong> o apelido informado é mostrado aos participantes e salvo localmente no seu computador para a próxima utilização. Não é necessário fornecer nome civil ou criar uma conta.</li>
+<li><strong>Informações da sala:</strong> nome, identificador temporário, disponibilidade, quantidade de participantes e indicação de proteção por senha são usados para descobrir e apresentar salas. O nome e a existência de uma sala protegida continuam visíveis na rede local.</li>
+<li><strong>Dados técnicos de rede:</strong> endereços IP locais, portas e informações de conexão WebRTC são processados para conectar os computadores. Eles podem ser acessíveis aos participantes e a dispositivos capazes de observar o tráfego local.</li>
+<li><strong>Senha opcional:</strong> é enviada ao computador anfitrião para verificar a entrada na sala. Não é anunciada no mDNS nem salva como preferência pelo aplicativo. Pode permanecer em memória e nos campos da interface durante a execução.</li>
+</ul>
+<h2>Onde os dados circulam</h2>
+<p>A descoberta de salas ocorre na rede local por mDNS. O computador que cria a sala coordena a entrada e a troca de informações de conexão; o áudio circula diretamente entre os participantes por WebRTC. O VozLAN não utiliza servidor próprio na nuvem para receber áudio ou guardar históricos de chamadas, nem servidores externos STUN/TURN.</p>
+<p>Não incluímos anúncios, rastreadores de publicidade ou telemetria própria no aplicativo. O publicador não recebe automaticamente o conteúdo das chamadas. Outros participantes podem, por meios externos ao VozLAN, ouvir, registrar ou compartilhar o que foi dito; o aplicativo não controla essas ações.</p>
+<h2>Segurança e redes confiáveis</h2>
+<p>O áudio usa a criptografia do WebRTC. Entretanto, a sinalização e a senha de entrada trafegam por WebSocket sem TLS na rede local. A senha limita a entrada normal na sala, mas não protege contra interceptação ou alteração desse tráfego por terceiros com acesso à rede.</p>
+<p>Use o VozLAN em redes confiáveis. Uma sala aberta admite outras pessoas alcançáveis na mesma sub-rede local. Estar no mesmo Wi-Fi não garante que a rede permita comunicação entre dispositivos; VPNs e configurações de rede também podem alterar quem é alcançável. O aplicativo não verifica a identidade real dos participantes.</p>
+<h2>Microfone e segundo plano</h2>
+<p>Você pode silenciar a transmissão pelo controle de microfone. Ao clicar no X ou em “Continuar em segundo plano”, a chamada continua: esconder a janela não silencia o microfone. Use “Sair da sala” para encerrar sua participação e parar as faixas de áudio; “Encerrar VozLAN” fecha o aplicativo. Também é possível controlar a permissão de microfone nas configurações de privacidade do Windows.</p>
+<h2>Armazenamento e exclusão</h2>
+<p>O VozLAN não mantém arquivo de áudio ou histórico de conversas. Dados necessários à chamada são tratados em memória durante a execução. O apelido fica no armazenamento local do WebView2; você pode substituí-lo no aplicativo e entrar novamente em uma sala para salvar a alteração. Dados locais também podem ser removidos ao redefinir os dados do aplicativo nas opções do Windows, quando essa opção estiver disponível.</p>
+<p>Windows e WebView2 podem criar caches e dados técnicos próprios. Backups e comportamentos de retenção do sistema operacional não são controlados por esta política. Não prometemos apagar cópias feitas por outros participantes ou por ferramentas externas.</p>
+<h2>Microsoft e contato de suporte</h2>
+<p>A Microsoft Store, o Windows e o WebView2 são serviços e componentes de terceiros, com práticas próprias de atualização e diagnóstico. Consulte a <a href="https://privacy.microsoft.com/pt-br/privacystatement">Declaração de Privacidade da Microsoft</a>.</p>
+<p>Se você enviar um e-mail ao suporte, o publicador e o provedor de e-mail receberão seu endereço, a mensagem e eventuais anexos para atender à solicitação. Evite enviar senhas, documentos ou gravações desnecessárias. As mensagens serão mantidas enquanto necessárias ao atendimento e às obrigações aplicáveis. Você pode solicitar informações, correção ou exclusão desses dados pelo e-mail abaixo, observadas as obrigações de retenção aplicáveis.</p>
+<h2>Suas escolhas e contato</h2>
+<p>Você escolhe o apelido, as salas em que entra, quando transmite áudio e quando sai. Não há conta VozLAN para excluir. Para tirar dúvidas ou exercer direitos relativos a dados que estejam sob responsabilidade do publicador, entre em contato pelo <a href="mailto:jlbnunes@live.com">jlbnunes@live.com</a>.</p>
+<h2>Alterações desta política</h2>
+<p>Esta página será atualizada quando as práticas descritas mudarem, com a nova data de atualização. Mudanças no aplicativo que acrescentem coleta ou funcionalidades devem ser refletidas aqui.</p>
+<footer>VozLAN · Publicador: JorgelbnWill · <a href="mailto:jlbnunes@live.com">Suporte e privacidade</a></footer>
+</main></body></html>

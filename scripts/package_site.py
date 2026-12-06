@@ -29,7 +29,11 @@ html = (ROOT / 'index.html').read_text(encoding='utf-8-sig')
 parser = SiteParser()
 parser.feed(html)
 assert len(parser.ids) == len(set(parser.ids)), 'Duplicate HTML IDs'
-files = {'index.html', 'sitemap.xml'}
+files = {'index.html', 'sitemap.xml', 'vozlan/privacidade/index.html'}
+privacy = SiteParser()
+privacy.feed((ROOT / 'vozlan/privacidade/index.html').read_text(encoding='utf-8'))
+assert len(privacy.ids) == len(set(privacy.ids)), 'Duplicate privacy page IDs'
+assert 'mailto:jlbnunes@live.com' in privacy.references, 'Privacy contact missing'
 for ref in parser.references:
     url = urlsplit(ref)
     if url.scheme or url.netloc:
