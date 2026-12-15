@@ -30,6 +30,9 @@ parser = SiteParser()
 parser.feed(html)
 assert len(parser.ids) == len(set(parser.ids)), 'Duplicate HTML IDs'
 files = {'index.html', 'sitemap.xml', 'vozlan/privacidade/index.html'}
+note = 'assets/voznote/privacidade/index.html'
+assert 'mailto:jlbnunes@live.com' in (ROOT / note).read_text(encoding='utf-8')
+files.add(note)
 privacy = SiteParser()
 privacy.feed((ROOT / 'vozlan/privacidade/index.html').read_text(encoding='utf-8'))
 assert len(privacy.ids) == len(set(privacy.ids)), 'Duplicate privacy page IDs'
